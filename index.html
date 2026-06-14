@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mahesh Rajmane | Cinematic Wedding Photography & Films</title>
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Playfair Display & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+  <!-- Tailwind Configuration for Fonts -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-black text-white font-sans antialiased">
+
+  <!-- HERO SECTION WITH VIDEO BACKGROUND -->
+  <section id="hero" class="relative h-screen w-full overflow-hidden bg-black">
+    <div class="absolute inset-0 z-0">
+      <video autoplay muted loop playsinline class="h-full w-full object-cover">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-wedding-couple-walking-in-the-forest-41617-large.mp4" type="video/mp4" />
+      </video>
+      <div class="absolute inset-0 bg-black/45"></div>
+      <div class="absolute inset-0 bg-gradient-to-b from-black/50 via-transparent to-black"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="relative z-20 flex items-center justify-between px-6 py-6 lg:px-16">
+      <div>
+        <h1 class="font-serif text-2xl text-white lg:text-3xl tracking-wide">Mahesh Rajmane</h1>
+        <p class="text-[10px] tracking-[4px] text-white/70 uppercase font-light mt-1">Photo & Films</p>
+      </div>
+      <div class="hidden md:flex items-center gap-8 text-sm tracking-widest uppercase text-white/80">
+        <a href="#portfolio" class="hover:text-white transition">Portfolio</a>
+        <a href="#services" class="hover:text-white transition">Services</a>
+        <a href="#contact" class="hover:text-white transition">Contact</a>
+      </div>
+      <a href="https://wa.me/918482855007" target="_blank" rel="noopener noreferrer" class="rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition duration-300 hover:bg-neutral-200 hover:scale-105 shadow-lg">
+        Book Your Date
+      </a>
+    </nav>
+
+    <!-- Core Hero Headings -->
+    <div class="relative z-20 flex h-[calc(100vh-100px)] items-center justify-center px-6 text-center">
+      <div class="max-w-5xl">
+        <p class="mb-4 tracking-[6px] uppercase text-white/80 text-xs md:text-sm font-light">Cinematic • Candid • Emotional</p>
+        <h1 class="font-serif text-4xl font-light leading-tight text-white md:text-7xl lg:text-8xl">Cinematic Wedding<br />Photography & Films</h1>
+        <p class="mx-auto mt-6 max-w-2xl text-base md:text-lg leading-relaxed text-white/70 font-light">Capturing genuine emotions, beautiful moments, and unforgettable stories through timeless photography and cinematic films.</p>
+        <div class="mt-10 flex flex-col justify-center gap-4 sm:flex-row items-center">
+          <a href="#portfolio" class="w-full sm:w-auto rounded-full bg-white px-8 py-4 font-medium text-black transition duration-300 hover:bg-neutral-200 hover:scale-105 text-center">View Portfolio</a>
+          <a href="https://wa.me/918482855007" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto rounded-full border border-white/60 px-8 py-4 font-medium text-white transition duration-300 hover:bg-white hover:text-black text-center">Book Your Date</a>
+        </div>
+        <div class="mt-16 animate-bounce text-white/40 text-xs tracking-widest uppercase">↓ Scroll Down</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO GALLERY SECTION -->
+  <section id="portfolio" class="py-24 px-6 lg:px-16 bg-neutral-950">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <p class="text-xs tracking-[4px] uppercase text-neutral-400 mb-2">Our Visual Tales</p>
+        <h2 class="font-serif text-3xl md:text-5xl font-light">Featured Portfolio</h2>
+        <div class="h-[1px] w-20 bg-white/20 mx-auto mt-4"></div>
+      </div>
+      
+      <!-- Visual Display Matrix -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Photo card 1 -->
+        <div class="group relative aspect-[3/4] overflow-hidden bg-neutral-900 rounded-sm">
+          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=800" alt="Wedding Couple" class="h-full w-full object-cover transition duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-6">
+            <div>
+              <p class="text-xs tracking-widest uppercase text-white/60">Royal Destination</p>
+              <h3 class="font-serif text-xl mt-1">Ankit & Preeti</h3>
+            </div>
+          </div>
+        </div>
+        <!-- Photo card 2 -->
+        <div class="group relative aspect-[3/4] overflow-hidden bg-neutral-900 rounded-sm">
+          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&q=80&w=800" alt="Wedding Details" class="h-full w-full object-cover transition duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-6">
+            <div>
+              <p class="text-xs tracking-widest uppercase text-white/60">Candid Moments</p>
+              <h3 class="font-serif text-xl mt-1">Rahul & Priya</h3>
+            </div>
+          </div>
+        </div>
+        <!-- Photo card 3 -->
+        <div class="group relative aspect-[3/4] overflow-hidden bg-neutral-900 rounded-sm">
+          <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&q=80&w=800" alt="Traditional Wedding" class="h-full w-full object-cover transition duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100" />
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition duration-300 flex items-end p-6">
+            <div>
+              <p class="text-xs tracking-widest uppercase text-white/60">Traditional Essence</p>
+              <h3 class="font-serif text-xl mt-1">Vikram & Neha</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES & COLLECTIONS SECTION -->
+  <section id="services" class="py-24 px-6 lg:px-16 bg-black">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-16">
+        <p class="text-xs tracking-[4px] uppercase text-neutral-400 mb-2">What We Offer</p>
+        <h2 class="font-serif text-3xl md:text-5xl font-light">Photography Collections</h2>
+        <div class="h-[1px] w-20 bg-white/20 mx-auto mt-4"></div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Tier 1 -->
+        <div class="border border-white/10 p-8 rounded-sm bg-neutral-950 flex flex-col justify-between">
+          <div>
+            <h3 class="font-serif text-2xl mb-2">Signature Photography</h3>
+            <p class="text-neutral-400 text-sm mb-6">Perfect for capturing crisp, emotional candid frames of your big day.</p>
+            <ul class="space-y-3 text-sm text-neutral-300 mb-8">
+              <li>• Lead Candid Photographer</li>
+              <li>• Traditional Team Support</li>
+              <li>• Unlimited High-Res Edited Photos</li>
+              <li>• Premium Wedding Lookbook Album</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/918482855007" class="block text-center rounded-full border border-white py-3 text-sm font-medium hover:bg-white hover:text-black transition">Inquire for Pricing</a>
+        </div>
+
+        <!-- Tier 2 (Highlighted) -->
+        <div class="border-2 border-white p-8 rounded-sm bg-neutral-900 relative flex flex-col justify-between transform lg:-translate-y-2">
+          <span class="absolute top-0 right-8 transform -translate-y-1/2 bg-white text-black text-[10px] tracking-widest uppercase font-bold px-3 py-1 rounded-full">Most Popular</span>
+          <div>
+            <h3 class="font-serif text-2xl mb-2">Complete Cinematic Film</h3>
+            <p class="text-neutral-300 text-sm mb-6">Comprehensive photography plus elite, cinematic-grade filmmaking storytelling.</p>
+            <ul class="space-y-3 text-sm text-neutral-200 mb-8">
+              <li>• 1 Cinematic Wedding Film Trailer (3-5 min)</li>
+              <li>• Full Length Documentary Film</li>
+              <li>• 2 Candid Photographers + 1 Cinematographer</li>
+              <li>• Drone Documentation Flight</li>
+              <li>• 2 Premium Hardbound Albums</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/918482855007" class="block text-center rounded-full bg-white py-3 text-sm font-medium text-black hover:bg-neutral-200 transition">Book Collection</a>
+        </div>
+
+        <!-- Tier 3 -->
+        <div class="border border-white/10 p-8 rounded-sm bg-neutral-950 flex flex-col justify-between">
+          <div>
+            <h3 class="font-serif text-2xl mb-2">Pre-Wedding Story</h3>
+            <p class="text-neutral-400 text-sm mb-6">A beautiful, scripted cinematic journey shot at premium locations before the wedding.</p>
+            <ul class="space-y-3 text-sm text-neutral-300 mb-8">
+              <li>• 1 Day Conceptual Shoot</li>
+              <li>• Cinematic Music Video Pre-teaser</li>
+              <li>• 50 Digital Retouched Portraits</li>
+              <li>• Styling & Concept Consultation</li>
+            </ul>
+          </div>
+          <a href="https://wa.me/918482855007" class="block text-center rounded-full border border-white py-3 text-sm font-medium hover:bg-white hover:text-black transition">Inquire for Pricing</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING INQUIRY SECTION -->
+  <section id="contact" class="py-24 px-6 lg:px-16 bg-neutral-950">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="text-xs tracking-[4px] uppercase text-neutral-400 mb-2">Let's Connect</p>
+      <h2 class="font-serif text-3xl md:text-5xl font-light mb-6">Let's Tell Your Story</h2>
+      <p class="text-neutral-400 max-w-lg mx-auto mb-12 text-sm md:text-base">Dates fill up fast during the wedding season. Drop details about your celebration timeline, and let's craft magic together.</p>
+      
+      <!-- Interactive Input Form Wrapper -->
+      <form action="#" method="POST" class="space-y-6 text-left" onsubmit="alert('Thank you for reaching out! Mahesh will get back to you soon.'); return false;">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <input type="text" name="name" placeholder="Your Name" required class="w-full bg-black border border-white/20 px-5 py-4 text-sm text-white focus:outline-none focus:border-white transition rounded-sm">
+          <input type="email" name="email" placeholder="Email Address" required class="w-full bg-black border border-white/20 px-5 py-4 text-sm text-white focus:outline-none focus:border-white transition rounded-sm">
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <input type="tel" name="phone" placeholder="Phone Number" required class="w-full bg-black border border-white/20 px-5 py-4 text-sm text-white focus:outline-none focus:border-white transition rounded-sm">
+          <input type="text" name="date" placeholder="Wedding Date (DD/MM/YYYY)" class="w-full bg-black border border-white/20 px-5 py-4 text-sm text-white focus:outline-none focus:border-white transition rounded-sm">
+        </div>
+        <textarea name="message" rows="5" placeholder="Tell us about your wedding visions..." required class="w-full bg-black border border-white/20 px-5 py-4 text-sm text-white focus:outline-none focus:border-white transition rounded-sm"></textarea>
+        
+        <div class="text-center pt-4">
+          <button type="submit" class="w-full md:w-auto rounded-full bg-white px-12 py-4 text-sm font-medium text-black transition duration-300 hover:bg-neutral-200 hover:scale-105">
+            Submit Inquiry
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-8 text-center text-xs text-neutral-600 border-t border-white/5 bg-black">
+    <p>&copy; 2026 Mahesh Rajmane Photo & Films. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
